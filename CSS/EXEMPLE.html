@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Navbar Bootstrap</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+
+    <!-- LOGO -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="logo.png" alt="Logo" width="40" height="40" class="me-2">
+      MonSite
+    </a>
+
+    <!-- Bouton menu mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- MENU -->
+    <div class="collapse navbar-collapse" id="menuNavbar">
+
+      <ul class="navbar-nav ms-auto">
+
+        <!-- Accueil -->
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Accueil</a>
+        </li>
+
+        <!-- Menu déroulant -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Services
+          </a>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Développement Web</a></li>
+            <li><a class="dropdown-item" href="#">Design Graphique</a></li>
+            <li><a class="dropdown-item" href="#">Marketing Digital</a></li>
+          </ul>
+        </li>
+
+        <!-- A propos -->
+        <li class="nav-item">
+          <a class="nav-link" href="#">À propos</a>
+        </li>
+
+        <!-- Contact -->
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+</nav> 
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* HERO */
+.hero {
+  position: relative;
+}
+
+/* Images carousel */
+.carousel-item img{
+  height: 70vh;
+  object-fit: cover;
+}
+
+/* Card superposée */
+.hero-card{
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  max-width: 420px;
+  z-index: 2;
+}
+
+/* Responsive mobile */
+@media (max-width:768px){
+
+  .carousel-item img{
+    height: 60vh;
+  }
+
+  .hero-card{
+    position: static;
+    transform: none;
+    margin: -60px auto 0 auto;
+    width: 90%;
+  }
+
+}
+
+</style>
+
+</head>
+<body>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+<div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<img src="https://picsum.photos/1600/800?1" class="d-block w-100" alt="">
+</div>
+
+<div class="carousel-item">
+<img src="https://picsum.photos/1600/800?2" class="d-block w-100" alt="">
+</div>
+
+<div class="carousel-item">
+<img src="https://picsum.photos/1600/800?3" class="d-block w-100" alt="">
+</div>
+
+</div>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+
+
+<!-- CARD OVERLAY -->
+<div class="hero-card">
+
+<div class="card shadow-lg border-0">
+
+<div class="card-body p-4">
+
+<h2 class="fw-bold mb-3">
+Bienvenue sur notre site
+</h2>
+
+<p class="text-muted">
+Découvrez nos services et solutions modernes pour développer votre projet rapidement et efficacement.
+</p>
+
+<a href="#" class="btn btn-primary">
+Découvrir plus
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+<!-- FOOTER -->
+<footer class="bg-dark text-light pt-5 pb-4">
+<!-- bg-dark : couleur de fond sombre -->
+<!-- text-light : texte en couleur claire -->
+<!-- pt-5 : padding top (espace en haut) -->
+<!-- pb-4 : padding bottom (espace en bas) -->
+
+<div class="container text-center text-md-start">
+<!-- container : centre le contenu et limite la largeur -->
+<!-- text-center : texte centré sur mobile -->
+<!-- text-md-start : texte aligné à gauche à partir des écrans moyens -->
+
+<div class="row text-center text-md-start">
+<!-- row : crée une ligne pour organiser les colonnes -->
+
+
+
+<!-- COLONNE 1 : Nom du centre -->
+<div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+<!-- col-md-3 : 3 colonnes sur écran moyen -->
+<!-- col-lg-3 : 3 colonnes sur grand écran -->
+<!-- col-xl-3 : 3 colonnes sur très grand écran -->
+<!-- mx-auto : centre la colonne -->
+<!-- mt-3 : marge en haut -->
+
+<h5 class="text-uppercase mb-4 font-weight-bold text-warning">
+Centre Industriel
+</h5>
+<!-- text-uppercase : texte en majuscule -->
+<!-- mb-4 : marge en bas -->
+<!-- text-warning : couleur jaune -->
+
+<p>
+Notre centre de formation forme les futurs techniciens et ingénieurs
+dans les domaines de l'industrie moderne.
+</p>
+
+</div>
+
+
+
+<!-- COLONNE 2 : Formations -->
+<div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+
+<h5 class="text-uppercase mb-4 font-weight-bold text-warning">
+Formations
+</h5>
+
+<p>
+<a href="#" class="text-light text-decoration-none">
+Maintenance industrielle
+</a>
+</p>
+
+<p>
+<a href="#" class="text-light text-decoration-none">
+Automatisme
+</a>
+</p>
+
+<p>
+<a href="#" class="text-light text-decoration-none">
+Électricité industrielle
+</a>
+</p>
+
+<p>
+<a href="#" class="text-light text-decoration-none">
+Mécanique industrielle
+</a>
+</p>
+
+</div>
+
+
+
+<!-- COLONNE 3 : Liens utiles -->
+<div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+
+<h5 class="text-uppercase mb-4 font-weight-bold text-warning">
+Liens utiles
+</h5>
+
+<p>
+<a href="#" class="text-light text-decoration-none">
+Accueil
+</a>
+</p>
+
+<p>
+<a href="#" class="text-light text-decoration-none">
+Nos formations
+</a>
+</p>
+
+<p>
+<a href="#" class="text-light text-decoration-none">
+Inscription
+</a>
+</p>
+
+<p>
+<a href="#" class="text-light text-decoration-none">
+Contact
+</a>
+</p>
+
+</div>
+
+
+
+<!-- COLONNE 4 : Contact -->
+<div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+
+<h5 class="text-uppercase mb-4 font-weight-bold text-warning">
+Contact
+</h5>
+
+<p>
+📍 Pointe-Noire, Congo
+</p>
+
+<p>
+📧 centreindustrie@email.com
+</p>
+
+<p>
+📞 +242 06 000 0000
+</p>
+
+<p>
+🕒 Lun - Ven : 8h - 17h
+</p>
+
+</div>
+
+</div>
+
+<hr class="mb-4">
+<!-- ligne horizontale -->
+
+
+
+<!-- COPYRIGHT -->
+<div class="row align-items-center">
+
+<div class="col-md-7 col-lg-8">
+
+<p>
+© 2026 Centre de Formation Industrielle - Tous droits réservés
+</p>
+
+</div>
+
+<div class="col-md-5 col-lg-4">
+
+<div class="text-center text-md-end">
+<!-- texte centré sur mobile -->
+<!-- aligné à droite sur écran moyen -->
+
+<a href="#" class="text-light me-4">Facebook</a>
+<a href="#" class="text-light me-4">LinkedIn</a>
+<a href="#" class="text-light">YouTube</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</footer>
